@@ -1,0 +1,7 @@
+@media (max-width:760px){
+  .nav ul{display:none}
+  .proj{grid-template-columns:1fr}
+  .cols,.about,.contact{grid-template-columns:1fr}
+  .marquee{-webkit-text-stroke:1.5px var(--ink)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cursor{animation:none}.marquee .track{animation:none}}
