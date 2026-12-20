@@ -4,10 +4,10 @@
 .marquee .track{display:flex;width:max-content;animation:roll 30s linear infinite}
 .marquee .track span{padding-right:.7em}
 @keyframes roll{to{transform:translateX(-50%)}}
-.hero .photo{position:relative;z-index:2;align-self:center;width:min(34rem,68vw,calc((100svh - 15rem)*.75));margin-bottom:calc(var(--fs)*-1)}
+.hero .photo{position:relative;z-index:2;align-self:center;width:min(68vw,clamp(14rem,calc((100svh - 22rem)*.75),34rem));margin-bottom:calc(var(--fs)*-.86)}
 .hero .photo::before{content:"";position:absolute;z-index:-1;inset:6% -22% 0;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--ink) 20%,transparent),transparent)}
 :root[data-theme="light"] .hero .photo::before{opacity:.35}
-.hero .photo img{display:block;width:100%;height:auto}
+.hero .photo img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(to bottom,#000 91%,transparent);mask-image:linear-gradient(to bottom,#000 91%,transparent)}
 .hero .info{position:relative;z-index:3;width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-top:2rem}
 .hero .role{font-size:clamp(1.3rem,3vw,2rem);font-weight:500;margin:0}
 .cursor{display:inline-block;width:2px;height:1em;background:var(--ink);vertical-align:-.12em;margin-left:2px;animation:blink 1s steps(1) infinite}
