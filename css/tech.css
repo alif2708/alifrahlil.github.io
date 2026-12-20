@@ -1,0 +1,10 @@
+/* Ikon teknologi yang melayang di kiri dan kanan foto */
+.tech{list-style:none;margin:0;padding:0}
+.tech li{position:absolute;top:var(--y);width:clamp(2rem,3.6vw,3.2rem);aspect-ratio:1;animation:bob 6s ease-in-out infinite;animation-delay:var(--d,0s)}
+.tech li.l{left:var(--x)}
+.tech li.r{right:var(--x)}
+.tech img{display:block;width:100%;height:100%;filter:grayscale(1) brightness(.8) opacity(.7);transition:filter .3s,transform .3s}
+:root[data-theme="dark"] .tech img{filter:grayscale(1) brightness(1.7) opacity(.6)}
+.tech li:hover img{filter:none;transform:scale(1.15)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.tech li{animation:none}}
