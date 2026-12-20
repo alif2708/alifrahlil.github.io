@@ -6,6 +6,6 @@
 @media (max-width:900px){.tech li.l{right:calc(100% + var(--gm))}.tech li.r{left:calc(100% + var(--gm))}}
 .tech img{display:block;width:100%;height:100%;filter:grayscale(1) brightness(.8) opacity(.7);transition:filter .3s,transform .3s}
 :root[data-theme="dark"] .tech img{filter:grayscale(1) brightness(1.7) opacity(.6)}
-.tech li:hover img{filter:none;transform:scale(1.15)}
+.tech li:hover img,:root[data-theme="dark"] .tech li:hover img{filter:none;transform:scale(1.15)}
 @keyframes bob{50%{transform:translateY(-10px)}}
 @media (prefers-reduced-motion:reduce){.tech li{animation:none}}
