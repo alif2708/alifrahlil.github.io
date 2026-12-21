@@ -18,6 +18,8 @@ h2{font-weight:900;text-transform:uppercase;font-size:clamp(2.2rem,6vw,4.4rem);l
 .award{display:flex;justify-content:space-between;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
 .award:first-of-type{border-top:1px solid var(--line)}
 .award strong{font-weight:800;font-size:1.2rem}
+.award p{margin:.15rem 0 0;color:var(--muted);font-size:.95rem}
+.award .mono{white-space:nowrap}
 .big{font-weight:900;text-transform:uppercase;font-size:clamp(3rem,13vw,10rem);line-height:.86;letter-spacing:-.05em;margin:0 0 2rem}
 .contact{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:end}
 .contact .list{display:grid;gap:.75rem}

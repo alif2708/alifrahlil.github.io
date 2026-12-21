@@ -2,7 +2,7 @@
 (function () {
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   var el = document.getElementById("typed");
-  var roles = ["Web Developer", "UI Designer", "Problem Solver"]; // ganti sesuai profesimu
+  var roles = ["Product Manager", "QA Lead", "Software Tester", "CS Student at UI"]; // ganti sesuai profesimu
   var r = 0, c = roles[0].length, del = true;
 
   function tick() {
