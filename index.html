@@ -12,6 +12,7 @@
 <link rel="stylesheet" href="css/nav.css">
 <link rel="stylesheet" href="css/hero.css">
 <link rel="stylesheet" href="css/tech.css">
+<link rel="stylesheet" href="css/folder.css">
 <link rel="stylesheet" href="css/sections.css">
 <link rel="stylesheet" href="css/responsive.css">
 </head>
@@ -58,8 +59,39 @@
   <section id="projects"><div class="wrap">
     <span class="mono">Selected work</span>
     <h2>Projects</h2>
-    <div class="proj"><div><h3>Kinetix Code</h3><p>A programming learning platform built with a team. I prioritize features, coordinate the team, and test the platform before release.</p></div><span class="tags mono">Product Management, QA</span><span class="mono">2026</span></div>
-    <div class="proj"><div><h3>CLS: Collaborative Learning Space</h3><p>A study platform for Computer Science students. It has a public Q&amp;A forum with search and upvotes, private Spaces joined with an invite code, shared learning materials, discussions with an anonymous mode, and quizzes that are graded automatically. Built with a team of four for the DDP1 course.</p></div><span class="tags mono">FastAPI, HTMX, PostgreSQL</span><span class="mono">2026</span></div>
+    <div class="folders">
+      <button class="folder" type="button" data-open="projects-dialog" aria-haspopup="dialog" aria-label="Open Projects folder, 2 projects">
+        <span class="f-back"></span>
+        <span class="f-card c1"><img src="img/projects/kinetix.webp" alt="" loading="lazy"></span>
+        <span class="f-card c2"><img src="img/projects/landy.webp" alt="" loading="lazy"></span>
+        <span class="f-front"><span class="f-hint mono">Open ↗</span><span class="f-count">2</span><span class="f-label">Projects</span></span>
+      </button>
+    </div>
+    <dialog id="projects-dialog" class="vault" aria-label="Projects">
+      <div class="vault-head"><h3>Projects</h3><button class="vault-close" type="button" aria-label="Close">×</button></div>
+      <div class="vault-track">
+        <article class="pcard">
+          <img src="img/projects/kinetix.webp" alt="Kinetix Code home page" width="1200" height="749" loading="lazy">
+          <div class="pbody">
+            <div class="ptitle"><img src="img/projects/kinetix-logo.webp" alt="" width="96" height="96"><h4>Kinetix Code</h4></div>
+            <span class="badge mono">Product Manager &amp; QA Lead</span>
+            <p>An interactive programming learning platform with algorithm visualizations, memory simulation, and a gamified learning path. I prioritize features, coordinate the team, and test before release.</p>
+            <div class="ptags mono"><span>Product Management</span><span>QA</span><span>Web</span></div>
+            <div class="pfoot"><a class="pill" href="https://kinetixcode.vercel.app" target="_blank" rel="noopener">Visit site ↗</a><span class="mono">2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <img src="img/projects/landy.webp" alt="NASA Space Apps Challenge" width="739" height="415" loading="lazy">
+          <div class="pbody">
+            <div class="ptitle"><h4>Landy: Lunar Landing Site Navigator</h4></div>
+            <span class="badge mono">NASA Space Apps Challenge · Team NYAWIT</span>
+            <p>A web-based mission console that ranks candidate Moon landing sites using NASA data. It scores sunlight, Earth communication, and terrain hazard over a full 29.5-day lunar cycle, on a 2D map and a 3D globe.</p>
+            <div class="ptags mono"><span>Python</span><span>FastAPI</span><span>React</span><span>Three.js</span></div>
+            <div class="pfoot"><a class="pill" href="https://nasa.taruna.me/" target="_blank" rel="noopener">Visit site ↗</a><span class="mono">2026</span></div>
+          </div>
+        </article>
+      </div>
+    </dialog>
   </div></section>
 
   <section id="skills"><div class="wrap">
@@ -128,5 +160,6 @@
 
 <script src="js/theme.js" defer></script>
 <script src="js/typing.js" defer></script>
+<script src="js/folder.js" defer></script>
 </body>
 </html>
