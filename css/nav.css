@@ -1,6 +1,7 @@
 /* nav */
 .nav{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + .75rem);z-index:10;width:min(60rem,calc(100% - 1.5rem));display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem .6rem .55rem 1rem;background:color-mix(in srgb,var(--panel) 88%,transparent);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:999px}
-.nav .logo{font-weight:900;letter-spacing:.02em;text-decoration:none}
+@font-face{font-family:"Beachman Script";src:url("../fonts/BeachmanScript.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+.nav .logo{font-family:"Beachman Script","Brush Script MT",cursive;font-weight:400;font-synthesis:none;font-size:1.9rem;line-height:1;letter-spacing:0;word-spacing:-.18em;text-decoration:none;white-space:nowrap}
 .nav ul{display:flex;gap:1.6rem;list-style:none;margin:0;padding:0}
 .nav ul a{text-decoration:none;color:var(--muted);font-size:.92rem}
 .nav ul a:hover{color:var(--ink)}
