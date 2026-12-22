@@ -21,8 +21,10 @@ h2{font-weight:900;text-transform:uppercase;font-size:clamp(2.2rem,6vw,4.4rem);l
 .award p{margin:.15rem 0 0;color:var(--muted);font-size:.95rem}
 .award .mono{white-space:nowrap}
 .big{font-weight:900;text-transform:uppercase;font-size:clamp(3rem,13vw,10rem);line-height:.86;letter-spacing:-.05em;margin:0 0 2rem}
-.contact{display:grid;grid-template-columns:1.3fr 1fr;gap:3rem;align-items:end}
+.contact{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:3rem;align-items:end}
 .contact .list{display:grid;gap:.75rem}
 .contact .list a{display:flex;justify-content:space-between;gap:1rem;padding:1rem 1.25rem;background:var(--panel);border:1px solid var(--line);border-radius:.8rem;text-decoration:none}
 .contact .list a:hover{border-color:var(--ink)}
 footer{padding:1.5rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (max-width:1100px){.contact{grid-template-columns:minmax(0,1fr);gap:2rem}.big{font-size:clamp(3rem,11vw,7rem)}}
+.contact .list a span:last-child{min-width:0;overflow-wrap:anywhere;text-align:right}

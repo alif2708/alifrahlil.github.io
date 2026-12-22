@@ -20,11 +20,9 @@
 <header class="nav">
   <a class="logo" href="#top">Alif Rahlil</a>
   <ul>
-    <li><a href="#projects">Projects</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#about">About</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#certificates">Certificates</a></li>
   </ul>
   <div class="right">
     <button class="icon" id="theme" type="button" aria-label="Switch between light and dark mode">◐</button>
@@ -52,19 +50,37 @@
         <p class="role"><span id="typed">Product Manager</span><span class="cursor" aria-hidden="true"></span></p>
         <p class="sub">Turning ideas into products that work.<br>Computer Science student at Universitas Indonesia.</p>
       </div>
-      <a class="pill out" href="#projects">See my projects</a>
+      <a class="pill out" href="#portfolio">See my projects</a>
     </div>
   </div>
 
-  <section id="projects"><div class="wrap">
+  <section id="portfolio"><div class="wrap">
     <span class="mono">Selected work</span>
-    <h2>Projects</h2>
+    <h2>Portfolio</h2>
     <div class="folders">
-      <button class="folder" type="button" data-open="projects-dialog" aria-haspopup="dialog" aria-label="Open Projects folder, 2 projects">
+      <button class="folder" type="button" data-open="projects-dialog" aria-haspopup="dialog" aria-label="Open Projects folder, 2 items">
         <span class="f-back"></span>
-        <span class="f-card c1"><img src="img/projects/kinetix.webp" alt="" loading="lazy"></span>
-        <span class="f-card c2"><img src="img/projects/landy.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:-1;--a:1;--z:8;--i:0"><img src="img/projects/kinetix.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:1;--a:1;--z:8;--i:1"><img src="img/projects/landy.webp" alt="" loading="lazy"></span>
         <span class="f-front"><span class="f-hint mono">Open ↗</span><span class="f-count">2</span><span class="f-label">Projects</span></span>
+      </button>
+      <button class="folder" type="button" data-open="experience-dialog" aria-haspopup="dialog" aria-label="Open Experience folder, 6 items">
+        <span class="f-back"></span>
+        <span class="f-card" style="--o:-2;--a:2;--z:6;--i:0"><img src="img/projects/kinetix.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:-1;--a:1;--z:8;--i:1"><span class="ph" style="--hue:215">BEM</span></span>
+        <span class="f-card" style="--o:0;--a:0;--z:10;--i:2"><span class="ph" style="--hue:265">OH</span></span>
+        <span class="f-card" style="--o:1;--a:1;--z:8;--i:3"><span class="ph" style="--hue:195">Sea</span></span>
+        <span class="f-card" style="--o:2;--a:2;--z:6;--i:4"><span class="ph" style="--hue:350">IDX</span></span>
+        <span class="f-front"><span class="f-hint mono">Open ↗</span><span class="f-count">6</span><span class="f-label">Experience</span></span>
+      </button>
+      <button class="folder" type="button" data-open="certs-dialog" aria-haspopup="dialog" aria-label="Open Certificates folder, 5 items">
+        <span class="f-back"></span>
+        <span class="f-card" style="--o:-2;--a:2;--z:6;--i:0"><img src="img/certs/nasa.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:-1;--a:1;--z:8;--i:1"><img src="img/certs/datathon.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:0;--a:0;--z:10;--i:2"><img src="img/certs/spm.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:1;--a:1;--z:8;--i:3"><img src="img/certs/gemini.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:2;--a:2;--z:6;--i:4"><img src="img/certs/uiuc.webp" alt="" loading="lazy"></span>
+        <span class="f-front"><span class="f-hint mono">Open ↗</span><span class="f-count">5</span><span class="f-label">Certificates</span></span>
       </button>
     </div>
     <dialog id="projects-dialog" class="vault" aria-label="Projects">
@@ -92,56 +108,65 @@
         </article>
       </div>
     </dialog>
-  </div></section>
-
-  <section id="skills"><div class="wrap">
-    <span class="mono">What I can do</span>
-    <h2>Skills</h2>
-    <div class="cols">
-      <div class="box"><h3>Product management</h3><p>Prioritizing features and coordinating a team from first idea to release.</p></div>
-      <div class="box"><h3>Quality assurance</h3><p>Testing software before it ships, so what reaches users is reliable.</p></div>
-      <div class="box"><h3>Development</h3><p>Python, FastAPI, PostgreSQL, HTML, and CSS, used in my coursework projects.</p></div>
-    </div>
-  </div></section>
-
-  <section id="about"><div class="wrap">
-    <span class="mono">About me</span>
-    <h2>Product thinker.<br>Quality minded.</h2>
-    <div class="about">
-      <div>
-        <p>Hi, I’m Muhammad Alif Rahlil Ramadhan, a Computer Science student at Universitas Indonesia with a strong interest in product management and software quality.</p>
-        <p>I’m currently building Kinetix Code, where I help prioritize features, coordinate the team, and test before release. I’m also curious about cybersecurity and finding ways to make systems more reliable and secure.</p>
+    <dialog id="experience-dialog" class="vault" aria-label="Experience">
+      <div class="vault-head"><h3>Experience</h3><div class="vault-tools"><button class="vault-nav" type="button" data-dir="-1" aria-label="Previous">‹</button><button class="vault-nav" type="button" data-dir="1" aria-label="Next">›</button><button class="vault-close" type="button" aria-label="Close">×</button></div></div>
+      <div class="vault-track">
+        <article class="pcard">
+          <img src="img/projects/kinetix.webp" alt="" loading="lazy">
+          <div class="pbody">
+            <h4>Product Manager &amp; QA Lead</h4>
+            <span class="badge mono">Kinetix Code · Part-time</span>
+            <p>Prioritizing features, coordinating the team, and testing the platform before release.</p>
+            <div class="pfoot"><span class="mono">Nov 2026 – Present</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <div class="ph" style="--hue:215">BEM</div>
+          <div class="pbody">
+            <h4>Department of Student Advocacy and Welfare</h4>
+            <span class="badge mono">BEM Fasilkom UI · Apprenticeship</span>
+            <p>Apprenticeship in the student advocacy and welfare department of the Faculty of Computer Science student executive board.</p>
+            <div class="pfoot"><span class="mono">Sep 2026 – Present</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <div class="ph" style="--hue:265">OH</div>
+          <div class="pbody">
+            <h4>1 on 1 Student Mentor</h4>
+            <span class="badge mono">Open House Fasilkom UI · Seasonal</span>
+            <p>Mentored prospective students one on one in the Ambassador’s Special Program, guiding them on academic life, curriculum, admission pathways, and student culture.</p>
+            <div class="pfoot"><span class="mono">Nov 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <div class="ph" style="--hue:195">Sea</div>
+          <div class="pbody">
+            <h4>Company Visit Participant</h4>
+            <span class="badge mono">Sea AI Lab, Sea Labs Indonesia · Seasonal</span>
+            <p>Selected for an industrial company visit to gain insights into large-scale tech ecosystems and software engineering practices.</p>
+            <div class="pfoot"><span class="mono">Sep 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <div class="ph" style="--hue:350">IDX</div>
+          <div class="pbody">
+            <h4>Capital Market School Participant</h4>
+            <span class="badge mono">Indonesia Stock Exchange · Seasonal</span>
+            <p>Learned the fundamentals of technical and fundamental analysis for the Indonesian capital market.</p>
+            <div class="pfoot"><span class="mono">Aug 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <div class="ph" style="--hue:170">SS</div>
+          <div class="pbody">
+            <h4>Social Media Partner</h4>
+            <span class="badge mono">seeside · Part-time</span>
+            <p>Remote, part-time role as a social media partner.</p>
+            <div class="pfoot"><span class="mono">Aug 2026</span></div>
+          </div>
+        </article>
       </div>
-      <div class="stats">
-        <div><b>5</b><span class="mono">Certificates</span></div>
-        <div><b>2</b><span class="mono">Current roles</span></div>
-        <div><b>2026</b><span class="mono">Joined UI</span></div>
-      </div>
-    </div>
-  </div></section>
-
-  <section id="experience"><div class="wrap">
-    <span class="mono">Where I’ve contributed</span>
-    <h2>Experience</h2>
-    <div class="award"><div><strong>Product Manager &amp; QA Lead</strong><p>Kinetix Code · Part-time</p></div><span class="mono">Nov 2026 – Present</span></div>
-    <div class="award"><div><strong>Department of Student Advocacy and Welfare</strong><p>BEM Fasilkom UI · Apprenticeship</p></div><span class="mono">Sep 2026 – Present</span></div>
-    <div class="award"><div><strong>1 on 1 Student Mentor</strong><p>Open House Fasilkom UI</p></div><span class="mono">Nov 2026</span></div>
-    <div class="award"><div><strong>Company Visit Participant</strong><p>Sea AI Lab, Sea Labs Indonesia</p></div><span class="mono">Sep 2026</span></div>
-    <div class="award"><div><strong>Capital Market School Participant</strong><p>Indonesia Stock Exchange · CMSC UI</p></div><span class="mono">Aug 2026</span></div>
-    <div class="award"><div><strong>Social Media Partner</strong><p>seeside · Part-time</p></div><span class="mono">Aug 2026</span></div>
-  </div></section>
-
-  <section id="certificates"><div class="wrap">
-    <span class="mono">Learning</span>
-    <h2>Certificates</h2>
-    <div class="folders">
-      <button class="folder" type="button" data-open="certs-dialog" aria-haspopup="dialog" aria-label="Open Certificates folder, 5 certificates">
-        <span class="f-back"></span>
-        <span class="f-card c1"><img src="img/certs/nasa.webp" alt="" loading="lazy"></span>
-        <span class="f-card c2"><img src="img/certs/datathon.webp" alt="" loading="lazy"></span>
-        <span class="f-front"><span class="f-hint mono">Open ↗</span><span class="f-count">5</span><span class="f-label">Certificates</span></span>
-      </button>
-    </div>
+    </dialog>
     <dialog id="certs-dialog" class="vault" aria-label="Certificates">
       <div class="vault-head"><h3>Certificates</h3><div class="vault-tools"><button class="vault-nav" type="button" data-dir="-1" aria-label="Previous">‹</button><button class="vault-nav" type="button" data-dir="1" aria-label="Next">›</button><button class="vault-close" type="button" aria-label="Close">×</button></div></div>
       <div class="vault-track">
@@ -192,6 +217,32 @@
         </article>
       </div>
     </dialog>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <span class="mono">What I can do</span>
+    <h2>Skills</h2>
+    <div class="cols">
+      <div class="box"><h3>Product management</h3><p>Prioritizing features and coordinating a team from first idea to release.</p></div>
+      <div class="box"><h3>Quality assurance</h3><p>Testing software before it ships, so what reaches users is reliable.</p></div>
+      <div class="box"><h3>Development</h3><p>Python, FastAPI, PostgreSQL, HTML, and CSS, used in my coursework projects.</p></div>
+    </div>
+  </div></section>
+
+  <section id="about"><div class="wrap">
+    <span class="mono">About me</span>
+    <h2>Product thinker.<br>Quality minded.</h2>
+    <div class="about">
+      <div>
+        <p>Hi, I’m Muhammad Alif Rahlil Ramadhan, a Computer Science student at Universitas Indonesia with a strong interest in product management and software quality.</p>
+        <p>I’m currently building Kinetix Code, where I help prioritize features, coordinate the team, and test before release. I’m also curious about cybersecurity and finding ways to make systems more reliable and secure.</p>
+      </div>
+      <div class="stats">
+        <div><b>5</b><span class="mono">Certificates</span></div>
+        <div><b>2</b><span class="mono">Current roles</span></div>
+        <div><b>2026</b><span class="mono">Joined UI</span></div>
+      </div>
+    </div>
   </div></section>
 
   <section id="contact"><div class="wrap">
