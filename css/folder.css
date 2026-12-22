@@ -22,9 +22,13 @@
 @keyframes vin{from{opacity:0;transform:translateY(1.5rem) scale(.97)}}
 .vault-head{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 1.5rem}
 .vault-head h3{margin:0;font-weight:900;text-transform:uppercase;letter-spacing:-.03em;font-size:1.8rem}
-.vault-close{width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer}
-.vault-close:hover{border-color:var(--ink)}
-.vault-track{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 1.5rem 1.5rem}
+.vault-close,.vault-nav{width:2.4rem;height:2.4rem;border-radius:50%;border:1px solid var(--line);background:none;color:var(--ink);font-size:1.3rem;line-height:1;cursor:pointer}
+.vault-close:hover,.vault-nav:hover{border-color:var(--ink)}
+.vault-tools{display:flex;gap:.5rem}
+.cimg{display:block;background:color-mix(in srgb,var(--ink) 6%,var(--panel));border-bottom:1px solid var(--line);cursor:zoom-in}
+.cimg img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.pfoot .acts{display:flex;gap:.5rem;flex-wrap:wrap}
+.vault-track{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:1.5rem;padding:0 1.5rem 1.5rem}
 .pcard{flex:0 0 min(33rem,84vw);scroll-snap-align:start;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:1rem;overflow:hidden}
 .pcard>img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-bottom:1px solid var(--line)}
 .pbody{display:flex;flex-direction:column;gap:.7rem;padding:1.25rem;flex:1}
