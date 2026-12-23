@@ -1,7 +1,7 @@
 /* Bagian Contact: form pesan, Find Me, dan buku tamu */
 .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-.cgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:1.5rem;align-items:start;margin-top:.5rem}
-.ccol{display:grid;gap:1.5rem;min-width:0}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem;align-items:stretch;margin-top:.5rem}
+.ccol{display:grid;min-width:0}
 .ccard{background:var(--panel);border:1px solid var(--line);border-radius:1rem;padding:1.5rem;min-width:0}
 .chead{margin:0 0 .35rem;font-weight:800;font-size:1.5rem;letter-spacing:-.02em;line-height:1.15}
 .csub{margin:0 0 1.1rem;color:var(--muted)}
@@ -10,13 +10,7 @@
 .cform textarea{resize:vertical;min-height:6.5rem}
 .cform input::placeholder,.cform textarea::placeholder{color:var(--muted)}
 .cform input:focus,.cform textarea:focus{outline:2px solid var(--ink);outline-offset:1px}
-.lbl{font-weight:500;font-size:.95rem;margin-top:.3rem}
-.lbl em{font-style:normal;color:var(--muted);font-weight:400}
-.hint{color:var(--muted);text-align:center;font-size:.85rem}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-.filebtn{display:flex;align-items:center;justify-content:center;gap:.6rem;cursor:pointer;border:1px dashed var(--line);border-radius:.6rem;padding:.75rem 1rem;color:var(--muted);background:color-mix(in srgb,var(--ink) 5%,var(--panel));overflow:hidden}
-.filebtn:hover,.filebtn:focus-within{border-color:var(--ink);color:var(--ink)}
-.filebtn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
 .csend{display:flex;align-items:center;justify-content:center;gap:.6rem;width:100%;cursor:pointer;font:500 1rem "Inter Tight",system-ui,sans-serif;background:var(--btn);color:var(--btn-ink);border:0;border-radius:.7rem;padding:.85rem 1rem}
 .csend:hover{filter:brightness(1.12)}
 .csend[disabled]{opacity:.6;cursor:wait}
@@ -35,18 +29,9 @@
 .ftxt strong{font-weight:500}
 .ftxt small{color:var(--muted);overflow:hidden;text-overflow:ellipsis}
 .fout{color:var(--muted)}
-.fphoto{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:.8rem;margin-top:1rem;border:1px solid var(--line)}
-.cnum{color:var(--muted);font-weight:500}
-.clist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:0;max-height:34rem;overflow-y:auto}
-.clist li{display:flex;gap:.8rem;padding:.9rem 0;border-top:1px solid var(--line)}
-.clist li:first-child{border-top:0}
-.cempty{color:var(--muted)}
-.av{flex:none;width:2.2rem;height:2.2rem;border-radius:50%;overflow:hidden;display:grid;place-items:center;font-weight:800;font-size:.95rem;color:#fff;background:hsl(var(--h,210) 45% 38%)}
-.av img{width:100%;height:100%;object-fit:cover;display:block}
-.cbody{flex:1;min-width:0}
-.crow{display:flex;justify-content:space-between;gap:1rem}
-.crow strong{font-weight:800;overflow-wrap:anywhere}
-.crow time{color:var(--muted);font-size:.8rem;white-space:nowrap}
-.cbody p{margin:.15rem 0 0;color:var(--muted);overflow-wrap:anywhere}
+.fphoto{display:block;width:100%;height:auto;aspect-ratio:4/3;object-position:50% 80%;object-fit:cover;border-radius:.8rem;margin-top:1rem;border:1px solid var(--line)}
 @media (max-width:900px){.cgrid{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:480px){.ccard{padding:1.1rem}.crow{flex-direction:column;gap:0}}
+@media (max-width:480px){.ccard{padding:1.1rem}}
+.ccard-form{display:flex;flex-direction:column}
+.cform-fill{flex:1;grid-template-rows:auto auto minmax(8rem,1fr) auto auto}
+.cform-fill textarea{height:100%;resize:none}
