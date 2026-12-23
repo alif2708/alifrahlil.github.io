@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Alif Rahlil Ramadhan – Portfolio</title>
+<meta name="claude:search" content="Single-page personal portfolio of a Computer Science student, product manager and QA lead, with a huge scrolling outlined name, floating tech icons, projects, skills, experience, certificates, and contact. Dark style with a light and dark mode toggle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css?v=3">
+<link rel="stylesheet" href="css/nav.css?v=3">
+<link rel="stylesheet" href="css/hero.css?v=3">
+<link rel="stylesheet" href="css/tech.css?v=3">
+<link rel="stylesheet" href="css/folder.css?v=3">
+<link rel="stylesheet" href="css/contact.css?v=4">
+<link rel="stylesheet" href="css/sections.css?v=3">
+<link rel="stylesheet" href="css/responsive.css?v=3">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#top">Alif Rahlil</a>
+  <ul>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <div class="right">
+    <button class="icon" id="theme" type="button" aria-label="Switch between light and dark mode">◐</button>
+    <a class="pill" href="#contact">Hire me</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="photo"><img src="img/foto.webp" alt="Portrait of Muhammad Alif Rahlil Ramadhan" width="800" height="1067">
+    <ul class="tech" aria-label="Tools and technologies">
+      <li class="l" style="--g:9vw;--gm:1.5vw;--y:3%;--d:0s" title="Python"><img src="img/tech/python.svg" alt="Python" width="64" height="64"></li>
+      <li class="l" style="--g:19vw;--gm:6vw;--y:22%;--d:-1.5s" title="FastAPI"><img src="img/tech/fastapi.svg" alt="FastAPI" width="64" height="64"></li>
+      <li class="l" style="--g:5vw;--gm:2vw;--y:38%;--d:-3s" title="PostgreSQL"><img src="img/tech/postgresql.svg" alt="PostgreSQL" width="64" height="64"></li>
+      <li class="l" style="--g:14vw;--gm:7vw;--y:56%;--d:-4.5s" title="Git"><img src="img/tech/git.svg" alt="Git" width="64" height="64"></li>
+      <li class="r" style="--g:16vw;--gm:1.5vw;--y:6%;--d:-.8s" title="Figma"><img src="img/tech/figma.svg" alt="Figma" width="64" height="64"></li>
+      <li class="r" style="--g:4vw;--gm:6vw;--y:24%;--d:-2.3s" title="Java"><img src="img/tech/java.svg" alt="Java" width="64" height="64"></li>
+      <li class="r" style="--g:20vw;--gm:2vw;--y:42%;--d:-3.8s" title="VS Code"><img src="img/tech/vscode.svg" alt="VS Code" width="64" height="64"></li>
+      <li class="r" style="--g:8vw;--gm:7vw;--y:58%;--d:-5.2s" title="HTML5"><img src="img/tech/html5.svg" alt="HTML5" width="64" height="64"></li>
+    </ul>
+    </div>
+    <h1 class="marquee"><span class="track"><span>Muhammad Alif Rahlil Ramadhan</span><span aria-hidden="true">Muhammad Alif Rahlil Ramadhan</span></span></h1>
+    <div class="wrap info">
+      <div>
+        <p class="role"><span id="typed">Product Manager</span><span class="cursor" aria-hidden="true"></span></p>
+        <p class="sub">Turning ideas into products that work.<br>Computer Science student at Universitas Indonesia.</p>
+      </div>
+      <a class="pill out" href="#portfolio">See my projects</a>
+    </div>
+  </div>
+
+  <section id="portfolio"><div class="wrap">
+    <span class="mono">Selected work</span>
+    <h2>Portfolio</h2>
+    <div class="folders">
+      <button class="folder" type="button" data-open="projects-dialog" aria-haspopup="dialog" aria-label="Open Projects folder, 2 items">
+        <span class="f-back"></span>
+        <span class="f-card" style="--o:-1;--a:1;--z:8;--i:0"><img src="img/projects/kinetix.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:1;--a:1;--z:8;--i:1"><img src="img/projects/landy.webp" alt="" loading="lazy"></span>
+        <span class="f-front"><span class="f-hint mono">Open ↗</span><span class="f-count">2</span><span class="f-label">Projects</span></span>
+      </button>
+      <button class="folder" type="button" data-open="experience-dialog" aria-haspopup="dialog" aria-label="Open Experience folder, 6 items">
+        <span class="f-back"></span>
+        <span class="f-card" style="--o:-2;--a:2;--z:6;--i:0"><img src="img/projects/kinetix.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:-1;--a:1;--z:8;--i:1"><img src="img/experience/bem.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:0;--a:0;--z:10;--i:2"><img src="img/experience/mentoring.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:1;--a:1;--z:8;--i:3"><img src="img/experience/sea-labs.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:2;--a:2;--z:6;--i:4"><img src="img/experience/idx.webp" alt="" loading="lazy"></span>
+        <span class="f-front"><span class="f-hint mono">Open ↗</span><span class="f-count">6</span><span class="f-label">Experience</span></span>
+      </button>
+      <button class="folder" type="button" data-open="certs-dialog" aria-haspopup="dialog" aria-label="Open Certificates folder, 5 items">
+        <span class="f-back"></span>
+        <span class="f-card" style="--o:-2;--a:2;--z:6;--i:0"><img src="img/certs/nasa.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:-1;--a:1;--z:8;--i:1"><img src="img/certs/datathon.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:0;--a:0;--z:10;--i:2"><img src="img/certs/spm.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:1;--a:1;--z:8;--i:3"><img src="img/certs/gemini.webp" alt="" loading="lazy"></span>
+        <span class="f-card" style="--o:2;--a:2;--z:6;--i:4"><img src="img/certs/uiuc.webp" alt="" loading="lazy"></span>
+        <span class="f-front"><span class="f-hint mono">Open ↗</span><span class="f-count">5</span><span class="f-label">Certificates</span></span>
+      </button>
+    </div>
+    <dialog id="projects-dialog" class="vault" aria-label="Projects">
+      <div class="vault-head"><h3>Projects</h3><button class="vault-close" type="button" aria-label="Close">×</button></div>
+      <div class="vault-track">
+        <article class="pcard">
+          <img src="img/projects/kinetix.webp" alt="Kinetix Code home page" width="1200" height="749" loading="lazy">
+          <div class="pbody">
+            <div class="ptitle"><img src="img/projects/kinetix-logo.webp" alt="" width="96" height="96"><h4>Kinetix Code</h4></div>
+            <span class="badge mono">Product Manager &amp; QA Lead</span>
+            <p>An interactive programming learning platform with algorithm visualizations, memory simulation, and a gamified learning path. I prioritize features, coordinate the team, and test before release.</p>
+            <div class="ptags mono"><span>Product Management</span><span>QA</span><span>Web</span></div>
+            <div class="pfoot"><a class="pill" href="https://kinetixcode.vercel.app" target="_blank" rel="noopener">Visit site ↗</a><span class="mono">2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <img src="img/projects/landy.webp" alt="NASA Space Apps Challenge" width="739" height="415" loading="lazy">
+          <div class="pbody">
+            <div class="ptitle"><h4>Landy: Lunar Landing Site Navigator</h4></div>
+            <span class="badge mono">NASA Space Apps Challenge · Team NYAWIT</span>
+            <p>A web-based mission console that ranks candidate Moon landing sites using NASA data. It scores sunlight, Earth communication, and terrain hazard over a full 29.5-day lunar cycle, on a 2D map and a 3D globe.</p>
+            <div class="ptags mono"><span>Python</span><span>FastAPI</span><span>React</span><span>Three.js</span></div>
+            <div class="pfoot"><a class="pill" href="https://nasa.taruna.me/" target="_blank" rel="noopener">Visit site ↗</a><span class="mono">2026</span></div>
+          </div>
+        </article>
+      </div>
+    </dialog>
+    <dialog id="experience-dialog" class="vault" aria-label="Experience">
+      <div class="vault-head"><h3>Experience</h3><div class="vault-tools"><button class="vault-nav" type="button" data-dir="-1" aria-label="Previous">‹</button><button class="vault-nav" type="button" data-dir="1" aria-label="Next">›</button><button class="vault-close" type="button" aria-label="Close">×</button></div></div>
+      <div class="vault-track">
+        <article class="pcard">
+          <img src="img/projects/kinetix.webp" alt="" loading="lazy">
+          <div class="pbody">
+            <h4>Product Manager &amp; QA Lead</h4>
+            <span class="badge mono">Kinetix Code · Part-time</span>
+            <p>Prioritizing features, coordinating the team, and testing the platform before release.</p>
+            <div class="pfoot"><span class="mono">Nov 2026 – Present</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <img src="img/experience/bem.webp" alt="BEM Fasilkom UI Sekolah BEM 2026 group photo" width="1000" height="625" loading="lazy">
+          <div class="pbody">
+            <h4>Department of Student Advocacy and Welfare</h4>
+            <span class="badge mono">BEM Fasilkom UI · Apprenticeship</span>
+            <p>Apprenticeship in the student advocacy and welfare department of the Faculty of Computer Science student executive board.</p>
+            <div class="pfoot"><span class="mono">Sep 2026 – Present</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <img src="img/experience/mentoring.webp" alt="Online mentoring session for Open House Fasilkom UI" width="1000" height="625" loading="lazy">
+          <div class="pbody">
+            <h4>1 on 1 Student Mentor</h4>
+            <span class="badge mono">Open House Fasilkom UI · Seasonal</span>
+            <p>Mentored prospective students one on one in the Ambassador’s Special Program, guiding them on academic life, curriculum, admission pathways, and student culture.</p>
+            <div class="pfoot"><span class="mono">Nov 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <img src="img/experience/sea-labs.webp" alt="Group photo at the Sea Labs Indonesia company visit" width="1000" height="625" loading="lazy">
+          <div class="pbody">
+            <h4>Company Visit Participant</h4>
+            <span class="badge mono">Sea AI Lab, Sea Labs Indonesia · Seasonal</span>
+            <p>Selected for an industrial company visit to gain insights into large-scale tech ecosystems and software engineering practices.</p>
+            <div class="pfoot"><span class="mono">Sep 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <img src="img/experience/idx.webp" alt="Sekolah Pasar Modal 2026 at the Indonesia Stock Exchange" width="1000" height="625" loading="lazy">
+          <div class="pbody">
+            <h4>Capital Market School Participant</h4>
+            <span class="badge mono">Indonesia Stock Exchange · Seasonal</span>
+            <p>Learned the fundamentals of technical and fundamental analysis for the Indonesian capital market.</p>
+            <div class="pfoot"><span class="mono">Aug 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <img src="img/experience/seeside.webp" alt="Seeside Studio logo" width="1000" height="625" loading="lazy">
+          <div class="pbody">
+            <h4>Social Media Partner</h4>
+            <span class="badge mono">seeside · Part-time</span>
+            <p>Remote, part-time role as a social media partner.</p>
+            <div class="pfoot"><span class="mono">Aug 2026</span></div>
+          </div>
+        </article>
+      </div>
+    </dialog>
+    <dialog id="certs-dialog" class="vault" aria-label="Certificates">
+      <div class="vault-head"><h3>Certificates</h3><div class="vault-tools"><button class="vault-nav" type="button" data-dir="-1" aria-label="Previous">‹</button><button class="vault-nav" type="button" data-dir="1" aria-label="Next">›</button><button class="vault-close" type="button" aria-label="Close">×</button></div></div>
+      <div class="vault-track">
+        <article class="pcard">
+          <a class="cimg" href="img/certs/nasa.webp" target="_blank" rel="noopener" aria-label="View NASA Space Apps Challenge certificate full size"><img src="img/certs/nasa.webp" alt="NASA Space Apps Challenge certificate" loading="lazy"></a>
+          <div class="pbody">
+            <h4>NASA Space Apps Challenge</h4>
+            <span class="badge mono">Galactic Problem Solver · NASA</span>
+            <p>Awarded for outstanding participation and efforts to address challenges on Earth and in space.</p>
+            <div class="pfoot"><div class="acts"><a class="pill" href="img/certs/nasa.webp" target="_blank" rel="noopener">View certificate ↗</a></div><span class="mono">Nov 14–15, 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <a class="cimg" href="img/certs/datathon.webp" target="_blank" rel="noopener" aria-label="View Datathon 2026 certificate of participation full size"><img src="img/certs/datathon.webp" alt="Datathon 2026 certificate of participation" loading="lazy"></a>
+          <div class="pbody">
+            <h4>Datathon 2026 Workshop</h4>
+            <span class="badge mono">RISTEK Fasilkom UI</span>
+            <p>Certificate of participation in the “How to Win Data Competitions” workshop.</p>
+            <div class="pfoot"><div class="acts"><a class="pill" href="img/certs/datathon.webp" target="_blank" rel="noopener">View certificate ↗</a></div><span class="mono">Aug 30, 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <a class="cimg" href="img/certs/spm.webp" target="_blank" rel="noopener" aria-label="View Sekolah Pasar Modal certificate of participation full size"><img src="img/certs/spm.webp" alt="Sekolah Pasar Modal certificate of participation" loading="lazy"></a>
+          <div class="pbody">
+            <h4>Sekolah Pasar Modal Level 1 &amp; 2</h4>
+            <span class="badge mono">CMSC UI × Indonesia Stock Exchange</span>
+            <p>Certificate of participation. Organized by the Capital Market Student Club UI with BEM Fasilkom UI, BEM Vokasi UI, and the Indonesia Stock Exchange.</p>
+            <div class="pfoot"><div class="acts"><a class="pill" href="img/certs/spm.webp" target="_blank" rel="noopener">View certificate ↗</a></div><span class="mono">Aug 28, 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <a class="cimg" href="img/certs/gemini.webp" target="_blank" rel="noopener" aria-label="View Gemini Certified Student certificate full size"><img src="img/certs/gemini.webp" alt="Gemini Certified Student certificate" loading="lazy"></a>
+          <div class="pbody">
+            <h4>Gemini Certified Student</h4>
+            <span class="badge mono">Google for Education · University</span>
+            <p>Shows the foundational knowledge and skills needed to use Google AI in education. Valid until Aug 16, 2029.</p>
+            <div class="pfoot"><div class="acts"><a class="pill" href="img/certs/gemini.webp" target="_blank" rel="noopener">View certificate ↗</a></div><span class="mono">Aug 16, 2026</span></div>
+          </div>
+        </article>
+        <article class="pcard">
+          <a class="cimg" href="img/certs/uiuc.webp" target="_blank" rel="noopener" aria-label="View Coursera course certificate from the University of Illinois Urbana-Champaign full size"><img src="img/certs/uiuc.webp" alt="Coursera course certificate from the University of Illinois Urbana-Champaign" loading="lazy"></a>
+          <div class="pbody">
+            <h4>Learning, Knowledge, and Human Development</h4>
+            <span class="badge mono">University of Illinois Urbana-Champaign · Coursera</span>
+            <p>Online course certificate, offered through Coursera.</p>
+            <div class="pfoot"><div class="acts"><a class="pill" href="img/certs/uiuc.webp" target="_blank" rel="noopener">View certificate ↗</a><a class="pill out" href="https://coursera.org/verify/8JQ12FPC0VRK" target="_blank" rel="noopener">Verify ↗</a></div><span class="mono">Nov 5, 2024</span></div>
+          </div>
+        </article>
+      </div>
+    </dialog>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <span class="mono">What I can do</span>
+    <h2>Skills</h2>
+    <div class="cols">
+      <div class="box"><h3>Product management</h3><p>Prioritizing features and coordinating a team from first idea to release.</p></div>
+      <div class="box"><h3>Quality assurance</h3><p>Testing software before it ships, so what reaches users is reliable.</p></div>
+      <div class="box"><h3>Development</h3><p>Python, FastAPI, PostgreSQL, HTML, and CSS, used in my coursework projects.</p></div>
+    </div>
+  </div></section>
+
+  <section id="about"><div class="wrap">
+    <span class="mono">About me</span>
+    <h2>Product thinker.<br>Quality minded.</h2>
+    <div class="about">
+      <div>
+        <p>Hi, I’m Muhammad Alif Rahlil Ramadhan, a Computer Science student at Universitas Indonesia with a strong interest in product management and software quality.</p>
+        <p>I’m currently building Kinetix Code, where I help prioritize features, coordinate the team, and test before release. I’m also curious about cybersecurity and finding ways to make systems more reliable and secure.</p>
+      </div>
+      <div class="stats">
+        <div><b>5</b><span class="mono">Certificates</span></div>
+        <div><b>2</b><span class="mono">Current roles</span></div>
+        <div><b>2026</b><span class="mono">Joined UI</span></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <span class="mono">Get in touch</span>
+    <h2>Contact me</h2>
+    <div class="cgrid">
+      <div class="ccol">
+        <div class="ccard">
+          <h3 class="chead">Contact</h3>
+          <p class="csub">Open to connect about product management, quality assurance, and technology. Send me a message!</p>
+          <form id="contact-form" class="cform" novalidate>
+            <label class="sr-only" for="cf-name">Your name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Your name" maxlength="80" autocomplete="name" required>
+            <label class="sr-only" for="cf-email">Your email</label>
+            <input id="cf-email" name="email" type="email" placeholder="Your email" maxlength="120" autocomplete="email" required>
+            <label class="sr-only" for="cf-message">Your message</label>
+            <textarea id="cf-message" name="message" rows="4" placeholder="Your message" maxlength="2000" required></textarea>
+            <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="csend" type="submit">Send Message</button>
+            <p class="cstatus" id="cf-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="ccard">
+          <h3 class="chead">Find Me</h3>
+          <ul class="flist">
+            <li><a href="https://www.linkedin.com/in/alifrahlil" target="_blank" rel="noopener"><span class="ico ico-li" aria-hidden="true"></span><span class="ftxt"><strong>Let’s Connect</strong><small>on LinkedIn</small></span><span class="fout" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.instagram.com/cheerslils" target="_blank" rel="noopener"><span class="ico ico-ig" aria-hidden="true"></span><span class="ftxt"><strong>Instagram</strong><small>@cheerslils</small></span><span class="fout" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/alif2708" target="_blank" rel="noopener"><span class="ico ico-gh" aria-hidden="true"></span><span class="ftxt"><strong>GitHub</strong><small>@alif2708</small></span><span class="fout" aria-hidden="true">↗</span></a></li>
+            <li><a href="mailto:alifrahil27@gmail.com"><span class="ico ico-mail" aria-hidden="true"></span><span class="ftxt"><strong>Email</strong><small>alifrahil27@gmail.com</small></span><span class="fout" aria-hidden="true">↗</span></a></li>
+          </ul>
+          <img class="fphoto" src="img/contact/me.webp" alt="Muhammad Alif Rahlil Ramadhan at Universitas Indonesia" width="720" height="900" loading="lazy">
+        </div>
+      </div>
+      <div class="ccol">
+        <div class="ccard">
+          <h3 class="chead">Write a Comment</h3>
+          <form id="comment-form" class="cform" novalidate>
+            <label class="lbl" for="cm-name">Name</label>
+            <input id="cm-name" name="cname" type="text" placeholder="Enter your name" maxlength="60" autocomplete="nickname" required>
+            <label class="lbl" for="cm-text">Comment</label>
+            <textarea id="cm-text" name="ctext" rows="3" placeholder="Write your comment here..." maxlength="500" required></textarea>
+            <span class="lbl">Profile Photo <em>(optional)</em></span>
+            <label class="filebtn"><input class="sr-only" type="file" id="cm-photo" accept="image/png,image/jpeg,image/webp"><span id="cm-photo-name">Choose Profile Photo</span></label>
+            <small class="hint">Max file size: 5MB</small>
+            <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="csend" type="submit">Send Comment</button>
+            <p class="cstatus" id="cm-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="ccard">
+          <h3 class="chead">Comments <span class="cnum" id="cm-count">(0)</span></h3>
+          <ul class="clist" id="cm-list" aria-live="polite"><li class="cempty">Loading comments…</li></ul>
+        </div>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap">© 2026 Muhammad Alif Rahlil Ramadhan. All rights reserved.</div></footer>
+
+<script src="js/theme.js?v=3" defer></script>
+<script src="js/typing.js?v=3" defer></script>
+<script src="js/folder.js?v=3" defer></script>
+<script src="js/contact.js?v=4" defer></script>
+</body>
+</html>

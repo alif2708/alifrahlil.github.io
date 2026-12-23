@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="css/hero.css?v=3">
 <link rel="stylesheet" href="css/tech.css?v=3">
 <link rel="stylesheet" href="css/folder.css?v=3">
+<link rel="stylesheet" href="css/contact.css?v=4">
 <link rel="stylesheet" href="css/sections.css?v=3">
 <link rel="stylesheet" href="css/responsive.css?v=3">
 </head>
@@ -246,24 +247,66 @@
   </div></section>
 
   <section id="contact"><div class="wrap">
-    <div class="contact">
-      <div>
-        <h2 class="big">Let’s work together</h2>
-        <p style="color:var(--muted);max-width:26rem;margin:0">Open to connect about product management, quality assurance, and technology. Send me a message and I’ll reply as soon as I can.</p>
+    <span class="mono">Get in touch</span>
+    <h2>Contact me</h2>
+    <div class="cgrid">
+      <div class="ccol">
+        <div class="ccard">
+          <h3 class="chead">Contact</h3>
+          <p class="csub">Open to connect about product management, quality assurance, and technology. Send me a message!</p>
+          <form id="contact-form" class="cform" novalidate>
+            <label class="sr-only" for="cf-name">Your name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Your name" maxlength="80" autocomplete="name" required>
+            <label class="sr-only" for="cf-email">Your email</label>
+            <input id="cf-email" name="email" type="email" placeholder="Your email" maxlength="120" autocomplete="email" required>
+            <label class="sr-only" for="cf-message">Your message</label>
+            <textarea id="cf-message" name="message" rows="4" placeholder="Your message" maxlength="2000" required></textarea>
+            <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="csend" type="submit">Send Message</button>
+            <p class="cstatus" id="cf-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="ccard">
+          <h3 class="chead">Find Me</h3>
+          <ul class="flist">
+            <li><a href="https://www.linkedin.com/in/alifrahlil" target="_blank" rel="noopener"><span class="ico ico-li" aria-hidden="true"></span><span class="ftxt"><strong>Let’s Connect</strong><small>on LinkedIn</small></span><span class="fout" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.instagram.com/cheerslils" target="_blank" rel="noopener"><span class="ico ico-ig" aria-hidden="true"></span><span class="ftxt"><strong>Instagram</strong><small>@cheerslils</small></span><span class="fout" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/alif2708" target="_blank" rel="noopener"><span class="ico ico-gh" aria-hidden="true"></span><span class="ftxt"><strong>GitHub</strong><small>@alif2708</small></span><span class="fout" aria-hidden="true">↗</span></a></li>
+            <li><a href="mailto:alifrahil27@gmail.com"><span class="ico ico-mail" aria-hidden="true"></span><span class="ftxt"><strong>Email</strong><small>alifrahil27@gmail.com</small></span><span class="fout" aria-hidden="true">↗</span></a></li>
+          </ul>
+          <img class="fphoto" src="img/contact/me.webp" alt="Muhammad Alif Rahlil Ramadhan at Universitas Indonesia" width="720" height="900" loading="lazy">
+        </div>
       </div>
-      <div class="list">
-        <a href="mailto:alifrahil27@gmail.com"><span class="mono">Email</span><span>alifrahil27@gmail.com</span></a>
-        <a href="https://github.com/alif2708" target="_blank" rel="noopener"><span class="mono">GitHub</span><span>github.com/alif2708</span></a>
-        <a href="https://www.linkedin.com/in/alifrahlil" target="_blank" rel="noopener"><span class="mono">LinkedIn</span><span>linkedin.com/in/alifrahlil</span></a>
+      <div class="ccol">
+        <div class="ccard">
+          <h3 class="chead">Write a Comment</h3>
+          <form id="comment-form" class="cform" novalidate>
+            <label class="lbl" for="cm-name">Name</label>
+            <input id="cm-name" name="cname" type="text" placeholder="Enter your name" maxlength="60" autocomplete="nickname" required>
+            <label class="lbl" for="cm-text">Comment</label>
+            <textarea id="cm-text" name="ctext" rows="3" placeholder="Write your comment here..." maxlength="500" required></textarea>
+            <span class="lbl">Profile Photo <em>(optional)</em></span>
+            <label class="filebtn"><input class="sr-only" type="file" id="cm-photo" accept="image/png,image/jpeg,image/webp"><span id="cm-photo-name">Choose Profile Photo</span></label>
+            <small class="hint">Max file size: 5MB</small>
+            <input class="hp" type="text" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="csend" type="submit">Send Comment</button>
+            <p class="cstatus" id="cm-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="ccard">
+          <h3 class="chead">Comments <span class="cnum" id="cm-count">(0)</span></h3>
+          <ul class="clist" id="cm-list" aria-live="polite"><li class="cempty">Loading comments…</li></ul>
+        </div>
       </div>
     </div>
   </div></section>
 </main>
 
-<footer><div class="wrap">© 2026 Muhammad Alif Rahlil Ramadhan. Built by hand.</div></footer>
+<footer><div class="wrap">© 2026 Muhammad Alif Rahlil Ramadhan. All rights reserved.</div></footer>
 
 <script src="js/theme.js?v=3" defer></script>
 <script src="js/typing.js?v=3" defer></script>
 <script src="js/folder.js?v=3" defer></script>
+<script src="js/contact.js?v=4" defer></script>
 </body>
 </html>
