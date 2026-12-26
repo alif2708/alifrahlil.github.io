@@ -1,0 +1,15 @@
+/* Kolase foto: foto meluncur dari tepi saat bagian ini terlihat */
+.stage{position:relative;aspect-ratio:8/5;margin-top:2rem}
+.photo{position:absolute;left:var(--x);top:var(--y);width:var(--w);margin:0;z-index:var(--z,1);box-sizing:border-box;border:5px solid #fff;border-radius:.6rem;background:#fff;overflow:hidden;box-shadow:0 .9rem 2rem rgba(0,0,0,.35);transform:translate(-50%,-50%) rotate(var(--r));transition:transform .95s cubic-bezier(.2,.8,.2,1),opacity .6s ease,box-shadow .3s ease;transition-delay:calc(var(--i)*70ms)}
+.photo img{display:block;width:100%;height:auto}
+.stage.pre .photo{opacity:0;transform:translate(calc(-50% + var(--fx)),calc(-50% + var(--fy))) rotate(calc(var(--r)*4)) scale(.7)}
+.stage:not(.pre) .photo:hover{transform:translate(-50%,-50%) rotate(0deg) scale(1.1);z-index:30;box-shadow:0 1.3rem 2.6rem rgba(0,0,0,.5);transition-delay:0s}
+@media (max-width:760px){
+  .stage{aspect-ratio:auto;display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start;padding:.5rem .3rem 1.5rem}
+  .photo{position:relative;left:auto;top:auto;width:auto;transform:rotate(calc(var(--r)*.6))}
+  .photo:nth-child(even){margin-top:1.6rem}
+  .photo:last-child{grid-column:1/-1;justify-self:center;width:62%;margin-top:0}
+  .stage.pre .photo{transform:translateY(2.5rem) rotate(calc(var(--r)*.6));opacity:0}
+  .stage:not(.pre) .photo:hover{transform:rotate(0deg) scale(1.04)}
+}
+@media (prefers-reduced-motion:reduce){.photo{transition:none}}
